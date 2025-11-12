@@ -2,7 +2,6 @@ import pygame
 import math
 import pyaudio
 
-
 screen_width = 500
 screen_height = 500
 
